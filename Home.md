@@ -1,2 +1,1 @@
-Welcome to the CTS wiki!
-[[backend]]
+[[backend2]]
